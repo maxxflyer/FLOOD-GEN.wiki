@@ -4,6 +4,9 @@ version 0.1
 version 0.2
 0x1f74a0581a64fed2923b60dd538becc6b34203ff
 
+version 0.3
+0x84dc529bc7a308dc106fd0523352ec6f375ebd18
+
 [
 	{
 		"constant": false,
