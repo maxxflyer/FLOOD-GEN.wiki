@@ -1,4 +1,8 @@
+version 0.1
 0x1613F7ac0ffc7826C2d772332f9289b1998f439D
+
+version 0.2
+0x1f74a0581a64fed2923b60dd538becc6b34203ff
 
 [
 	{
