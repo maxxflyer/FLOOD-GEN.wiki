@@ -1,6 +1,7 @@
 v01 0xbac8813bd946e5397abfd2237316115b727f587b
 
 **token abi:**
+
 [
 	{
 		"constant": true,
