@@ -5,7 +5,7 @@ Welcome to the FLOOD-GEN wiki!
 0xbac8813bd946e5397abfd2237316115b727f587b
 
 
-**erc20_indivisible **
+**erc20_indivisible**
 
 
 
