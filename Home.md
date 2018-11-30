@@ -7,6 +7,7 @@ Welcome to the FLOOD-GEN wiki!
 
 **erc20_indivisible**
 
+0x6f33A4988D4d2971171844a17D6DD46bB26150eE
 
 
 **burnable_token**
