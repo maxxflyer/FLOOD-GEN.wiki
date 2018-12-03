@@ -12,7 +12,7 @@ Welcome to the FLOOD-GEN wiki!
 
 **burnable_token**
 
-0x1f391728beb6b51dd712e2a53e7d6340ab045b5f
+0x8d9ac48da12776a86ba6dbb66166bab8112de4e5
 
 
 
