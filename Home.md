@@ -34,5 +34,9 @@ Welcome to the FLOOD-GEN wiki!
 
 0xCE720c1B5ac779B8aDef30dD6D2d5Af2aa1BF3ec
 
+**simple_seed_token**
+
+0xee0468d28da5d57f1782e5129935e56bb0472f91
+
 
 
