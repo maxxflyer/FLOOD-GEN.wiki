@@ -1,5 +1,9 @@
 Welcome to the FLOOD-GEN wiki!
 
+**nameSys**
+
+0x63030f02d4B18acB558750db1Dc9A2F3961531eE
+
 **basic_erc20_token**
 
 0xbac8813bd946e5397abfd2237316115b727f587b
