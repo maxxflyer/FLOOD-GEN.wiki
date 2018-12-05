@@ -30,7 +30,9 @@ Welcome to the FLOOD-GEN wiki!
 
 0x3456ab5fd5783bf507159d8f475018be3f91e474
 
+**transfer_fee_erc20**
 
+0xCE720c1B5ac779B8aDef30dD6D2d5Af2aa1BF3ec
 
 
 
