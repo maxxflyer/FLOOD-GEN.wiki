@@ -14,6 +14,10 @@ Welcome to the FLOOD-GEN wiki!
 
 0x8d9ac48da12776a86ba6dbb66166bab8112de4e5
 
+**public resolver**
+
+0xd3ddccdd3b25a8a7423b5bee360a42146eb4baf3
+
 
 
 
