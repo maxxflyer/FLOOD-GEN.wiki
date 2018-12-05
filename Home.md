@@ -28,7 +28,7 @@ Welcome to the FLOOD-GEN wiki!
 
 **unlimited_supply_erc20**
 
-0x3456ab5fd5783bf507159d8f475018be3f91e474
+0x3b7d54413ca39b3714e040e2c87e2a3ac77ece6e
 
 **transfer_fee_erc20**
 
