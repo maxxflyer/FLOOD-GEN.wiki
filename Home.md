@@ -4,6 +4,10 @@ Welcome to the FLOOD-GEN wiki!
 
 0x63030f02d4B18acB558750db1Dc9A2F3961531eE
 
+**Flood**
+
+0xd06d0e6694a2f12864941fc73d140346da143200
+
 **basic_erc20_token**
 
 0xbac8813bd946e5397abfd2237316115b727f587b
