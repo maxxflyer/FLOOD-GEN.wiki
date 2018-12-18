@@ -1,5 +1,9 @@
 Welcome to the FLOOD-GEN wiki!
 
+**IPFS address by version:**
+
+[v1.0](http://gateway.ipfscloud.store/ipfs/QmTB1LEkM294YQfKgYXrtvGZQGRXDbBQdEnjnb6Nd1YXUm/)
+
 **nameSys**
 
 0x63030f02d4B18acB558750db1Dc9A2F3961531eE
